@@ -19814,13 +19814,10 @@
   <block id="bca83d9b7fd483d2b31ea2e7214b98ac" category="paragraph">*注:* us-east-1 の値は、us-east-1 リージョンで作成されたバケット内のオブジェクトと、リージョンが指定されていないバケット内のオブジェクトに一致します。見る<block ref="e5c54d8846d021d334586cf482ada6b8" category="inline-link-macro-rx"></block> 。</block>
   <block id="912d112be77e3a707754192fe7021edf" category="admonition">メタデータのみのストレージ ノードにはストレージ グレードを割り当てることができません。詳細については、 <block ref="8e49185a846f0d976af4a2b64adfc64f" category="inline-link-macro-rx"></block> 。</block>
   <block id="7b8951835e96f38016e92b0aeaf3a23e" category="video-title">ILMポリシーの概要</block>
-  <block id="0d7e376400a0d8aade9d8bc6c81e1d13" category="paragraph">複数のポリシーを有効にするには、ポリシー タグを作成し、各タグにポリシーを割り当てる必要があります。グリッドには最大 10 個のポリシー タグを作成できます。</block>
   <block id="04d4ebbc79f7295128f39acdcf1ec105" category="admonition">複数のポリシー タグが使用されている場合、テナントがバケットにポリシー タグを頻繁に再割り当てすると、グリッドのパフォーマンスに影響が出る可能性があります。信頼できないテナントがある場合は、デフォルト ポリシー タグのみを使用することを検討してください。</block>
   <block id="5babe2f47877fbc147c02124fab912d7" category="list-text">*構成* &gt; *システム* &gt; *S3 オブジェクト ロック* を選択します。</block>
   <block id="a516294ca97700614be5758a46f7a122" category="inline-link-macro">ブランチバケット</block>
   <block id="9cf70325d498b88ecee626a90942e04e" category="paragraph">デフォルトのポリシーがストレージ要件を満たしていない場合は、独自のルールとポリシーを作成できます。見る<block ref="5ac6e584006f202b247f942f347e42b2" category="inline-link-macro-rx"></block>そして<block ref="ff256b0651fbb3c40dff0aba7e882bf9" category="inline-link-macro-rx"></block>。</block>
-  <block id="ec6393b9e4f4bb19ee96e0ec5dcadf33" category="inline-link-macro">最大10個のポリシータグを作成する</block>
-  <block id="82b3ed716136d6256ce8431c870928a9" category="admonition">あなたはできる<block ref="82f4af3fc5906c0e47f3ee25cca87c63" category="inline-link-macro-rx"></block>グリッド用です。</block>
   <block id="ee03459b1ca3ccb18efbcd4b518c556b" category="list-text">*構成* &gt; *システム* &gt; *消去コーディング*を選択します。</block>
   <block id="8103bf48f083514a91359afa9bcf3346" category="inline-link-macro">ILMポリシータグの作成について学ぶ</block>
   <block id="72857363af0a14a03ed2d580d4561894" category="paragraph"><block ref="72857363af0a14a03ed2d580d4561894" category="inline-link-macro-rx"></block></block>
@@ -23965,4 +23962,7 @@
   <block id="731a2e9615c46dc92a43d17a4ed3ebcd" category="paragraph">AutoSupportを有効にすると、健全性およびステータスパッケージがテクニカルサポートに送信されます。すべてのAutoSupportパッケージに対して、追加の宛先を1つ指定できます。</block>
   <block id="31112105d0d63eb6fd30a9c1eb9f0e75" category="list-text">ウェブフックエンドポイントを保存した後、StorageGRIDはエンドポイントに到達可能であることを確認するために、以下のテストメッセージを送信します：<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>。これらのテストメッセージは無視して構いません。</block>
   <block id="28c2a3ac40f2dc02c87ff64610035872" category="paragraph">エラーを解決するためにエンドポイントを編集する必要がある場合は、「テストして変更を保存」を選択すると、StorageGRIDは更新されたエンドポイントを検証し、現在の認証情報でアクセスできることを確認します。エンドポイントへの接続は、各サイトの1つのノードから検証されます。さらに、Webhookエンドポイントを保存した後、StorageGRIDはエンドポイントに到達可能であることを確認するために、以下のテストメッセージを送信します：<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>。これらのテストメッセージは無視して構いません。</block>
+  <block id="29e60a1b7761db4110c4d45ca9a40f4e" category="paragraph">複数のポリシーを有効にするには、ポリシータグを作成し、各タグにポリシーを割り当てる必要があります。グリッドには最大40個のポリシータグを作成できます。</block>
+  <block id="27aa139f80114d49bcf030c9f4465676" category="inline-link-macro">最大40個のポリシータグを作成します</block>
+  <block id="11374f7c5ecc01be1bef9c17e40786c6" category="admonition">グリッドに対して<block ref="c91cd15d465849db5f3c86c7e7d51fb4" category="inline-link-macro-rx"></block>できます。</block>
 </blocks>

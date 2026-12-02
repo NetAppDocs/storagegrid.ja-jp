@@ -943,7 +943,6 @@
   <block id="7cd7a1d78d9d5644bfd2cde135de4190" category="paragraph">必要に応じて、ソフトウェアアップデートのチェックを無効にすることもできます。たとえば、 WAN でアクセスできないシステムの場合は、ダウンロードエラーを回避するためにチェックを無効にする必要があります。</block>
   <block id="872af72841e06a4c81fd8db1cedad970" category="list-text">[Check for software updates]*チェックボックスをオフにします。</block>
   <block id="c8a5df7ca9a1323633d53cbdd141a6a9" category="section-title">AutoSupport デスティネーションを追加します</block>
-  <block id="38ffa9cd8d23557eb1b5ae63a12bde63" category="paragraph">AutoSupportを有効にすると、ヘルスパッケージとステータスパッケージがテクニカルサポートに送信されます。すべてのAutoSupportパッケージに対して、追加の送信先を1つ指定できます。</block>
   <block id="66675066c97286adca2b43bb199956a5" category="inline-xref">AutoSupportパッケージのプロトコルの指定</block>
   <block id="10a09231eaed6c17c069c0e201daa44d" category="paragraph">AutoSupportパッケージの送信に使用するプロトコルを確認または変更するには、の手順を参照してください<block ref="94f51e1287d131055c6c2ad86ec09646" category="inline-xref-macro-rx"></block>。</block>
   <block id="5d74cbbe659ad74894c313fb5b1505a2" category="admonition">SMTPプロトコルを使用してAutoSupportパッケージを追加の送信先に送信することはできません。</block>
@@ -9522,7 +9521,6 @@
   <block id="b5b5e9c79aa3fcbe36899ca67e3a3535" category="paragraph">[ 接続のテスト * ] を選択すると、 StorageGRID はプラットフォームサービスエンドポイントが存在すること、および現在のクレデンシャルでアクセスできることを検証します。エンドポイントへの接続は、各サイトの 1 つのノードから検証されます。</block>
   <block id="24a432ad8d7e085a84332f726a615631" category="section-title">エンドポイントエラーの解決</block>
   <block id="fd2c9b9eb5bb9805f59b451727fbe821" category="paragraph">エンドポイントの詳細ページの「 * Last error * 」メッセージを使用して、エラーの原因を特定できます。一部のエラーでは、問題 を解決するためにエンドポイントの編集が必要になります。たとえば、 StorageGRID に正しいアクセス権限がないか、アクセスキーが期限切れになっているためにデスティネーションの S3 バケットにアクセスできない場合、 CloudMirror のエラーが発生することがあります。メッセージは「Either the endpoint credentials or the destination access needs to be updated」で、詳細は「AccessDenied」または「InvalidAccessKeyId」です。</block>
-  <block id="a7726c1313e56c1dfaede151b96dc7ba" category="paragraph">エラーを解決するためにエンドポイントを編集する必要がある場合は、「 * 変更のテストと保存 * 」を選択すると、 StorageGRID によって更新されたエンドポイントが検証され、現在のクレデンシャルで到達できることが確認されます。エンドポイントへの接続は、各サイトの 1 つのノードから検証されます。</block>
   <block id="f0cf5556706f0b04333f10689f2a03b0" category="list-text">エンドポイントの詳細ページで、 * 構成 * を選択します。</block>
   <block id="79abb6951aa7797f43f9decc47a369cb" category="list-text">必要に応じてエンドポイントの設定を編集します。</block>
   <block id="b2d014899b71e474abc60f742e307824" category="section-title">必要な権限がないエンドポイントクレデンシャルです</block>
@@ -23965,4 +23963,6 @@
   <block id="63981efce677212da0fd4eb0b567b15d" category="sidebar">例9：バージョン管理を一時停止した後、非現行バージョンと削除マーカーを削除する</block>
   <block id="94e45950fc7164e33eb987ad6f8c2f3d" category="list-text"><block ref="94e45950fc7164e33eb987ad6f8c2f3d" category="inline-link-macro-rx"></block></block>
   <block id="731a2e9615c46dc92a43d17a4ed3ebcd" category="paragraph">AutoSupportを有効にすると、健全性およびステータスパッケージがテクニカルサポートに送信されます。すべてのAutoSupportパッケージに対して、追加の宛先を1つ指定できます。</block>
+  <block id="31112105d0d63eb6fd30a9c1eb9f0e75" category="list-text">ウェブフックエンドポイントを保存した後、StorageGRIDはエンドポイントに到達可能であることを確認するために、以下のテストメッセージを送信します：<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>。これらのテストメッセージは無視して構いません。</block>
+  <block id="28c2a3ac40f2dc02c87ff64610035872" category="paragraph">エラーを解決するためにエンドポイントを編集する必要がある場合は、「テストして変更を保存」を選択すると、StorageGRIDは更新されたエンドポイントを検証し、現在の認証情報でアクセスできることを確認します。エンドポイントへの接続は、各サイトの1つのノードから検証されます。さらに、Webhookエンドポイントを保存した後、StorageGRIDはエンドポイントに到達可能であることを確認するために、以下のテストメッセージを送信します：<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>。これらのテストメッセージは無視して構いません。</block>
 </blocks>
